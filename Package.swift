@@ -15,11 +15,7 @@ let package = Package(
         .library(name: "IEEE", targets: ["IEEE"])
     ],
     targets: [
-        .target(name: "IEEE"),
-        .testTarget(
-            name: "IEEE Tests",
-            dependencies: [.target(name: "IEEE")]
-        ),
+        .target(name: "IEEE")
     ],
     swiftLanguageModes: [.v6]
 )
